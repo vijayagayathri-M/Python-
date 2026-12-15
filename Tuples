@@ -1,0 +1,30 @@
+
+t = (10, 20, 30, 10, 40, 50)
+
+print("Original Tuple:", t)
+
+print("Length of Tuple:", len(t))
+
+print("Maximum Element:", max(t))
+
+print("Minimum Element:", min(t))
+
+print("Sum of Elements:", sum(t))
+
+print("Count of 10:", t.count(10))
+
+print("Index of 30:", t.index(30))
+
+print("First Element:", t[0])
+
+print("Last Element:", t[-1])
+
+print("Sorted Tuple:", tuple(sorted(t)))
+
+print("Repeated Tuple:", t * 2)
+
+t1 = (60, 70, 80)
+print("Another Tuple:", t1)
+print("Concatenated Tuple:", t + t1)
+l = list(t)
+print("Tuple Converted into List:", l)
